@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📚 Book List Frontend
 
-## Getting Started
+A modern **Book List frontend** for managing your book collection.  
+Connects to a backend API to **add, edit, delete, and view books** with a clean and responsive UI.
 
-First, run the development server:
+---
+
+## 🔗 Features
+
+The frontend interacts with the **Book List API**, which supports the following:
+
+- 🆕 **Add Books** – Add new books with title, author, and read status.
+- 📖 **View Books** – Display all books in a table with their details.
+- ✏️ **Edit Books** – Update book information.
+- 🗑️ **Delete Books** – Remove books from the list.
+- 🔍 **View by ID** – Fetch and display a specific book by its ID.
+
+Each book contains:
+
+- 🏷️ **Title**
+- 🖼️**Cover Image**
+- ✍️ **Author**
+- ✅ **Read / Not Read Status**
+- 🆔 **Unique ID**
+
+---
+
+## 🚀 Technologies Used
+
+- **Next.js 16** – Modern React framework with App Router
+- **Tailwind CSS v4** – For responsive, utility-first styling
+- **PostCSS** – To compile Tailwind
+- **Axios** – For connecting to the backend API
+
+---
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/siddiq541/booklist-frontend.git
+cd booklist-frontend
+```
+
+### 2. Install dependencies
+
+```bash
+   npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env.local` file in the root:
+
+NEXT_PUBLIC_API_URL=https://your-backend-render-url.onrender.com
+
+Replace with your deployed backend URL.
+
+### 4. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
+to view your app.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📌 Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Add a Book:** Go to the "Add Book" page, fill in the form, and submit.
 
-## Learn More
+- **Edit a Book:** Click the edit icon next to a book, update the details, and save.
 
-To learn more about Next.js, take a look at the following resources:
+- **Delete a Book:** Click the delete icon to remove the book.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **View Books:** The homepage lists all books in a table format.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Fetch by ID:** Navigate to `/books/[id]` to view a single book (optional feature).
 
-## Deploy on Vercel
+## 🎨 Styling
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Fully responsive design with `Tailwind CSS v4`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Utility classes used for layout, colors, typography, and spacing
+
+- Easy to extend with custom components or themes
+
+## ⚡ Future Enhancements
+
+User authentication for private book lists
+
+Search and filter by title, author, or read status
+
+Sort books by title or read status
+
+Dark mode support
+
+## 📄 License
+
+MIT License © 2025 – M.Siddiq
